@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.3 — 2026-12-06
+
+### Fixed
+
+- Require `filelock>=4.3.0,<5` to exclude versions affected by upstream security
+  advisories. Update the locked filelock version to 4.3.3.
+
 ## 1.1.2 — 2026-11-22
 
 ### Added
